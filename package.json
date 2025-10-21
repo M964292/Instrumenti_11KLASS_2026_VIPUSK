@@ -1,0 +1,14 @@
+{
+  "name": "virtual-piano",
+  "version": "1.0.0",
+  "description": "Виртуальное пианино для веб-браузера",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
